@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOMEGUARD"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Panel de seguridad doméstica"
+            android:textSize="16sp"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="30dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESTADO DEL SISTEMA"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#17365D"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/tvEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Estado: esperando conexión"
+                android:textSize="17sp"
+                android:textColor="#64748B"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvDistancia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Distancia actual: -- cm"
+                android:textSize="17sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvRango"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rango de activación: -- cm"
+                android:textSize="17sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvBuzzer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Buzzer: sin datos"
+                android:textSize="17sp"
+                android:textColor="#17365D"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSilenciar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SILENCIAR ALARMA"
+            android:backgroundTint="#C0392B"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="30dp"/>
+
+        <Button
+            android:id="@+id/btnConfiguracion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONFIGURAR RANGO"
+            android:backgroundTint="#17365D"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnHistorial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HISTORIAL DE ALERTAS"
+            android:backgroundTint="#17365D"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CERRAR SESIÓN"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HomeGuard - Seguridad inteligente"
+            android:textSize="12sp"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

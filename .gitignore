@@ -31,3 +31,19 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Kotlin
+.kotlin/
+
+# Android App Bundle
+*.aab
+
+# Configuraciones y secretos
+.env
+.env.*
+keystore.properties
+
+# Archivos locales del sistema
+.DS_Store
+Thumbs.db
+
