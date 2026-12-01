@@ -134,6 +134,74 @@ Se han implementado y probado las funcionalidades principales de la aplicación,
 
 El proyecto tiene fines académicos y demostrativos. No constituye un sistema de alarma certificado para instalaciones profesionales.
 
+## Integración IoT con ESP32
+
+HomeGuard es un sistema de seguridad doméstica que integra una aplicación Android desarrollada en Kotlin con un microcontrolador ESP32, un sensor ultrasónico HC-SR04 y Firebase Realtime Database.
+
+El sistema permite detectar objetos dentro de un rango configurable, activar una alarma sonora y controlar su funcionamiento desde la aplicación móvil.
+
+### Componentes utilizados
+
+- ESP32 DOIT DevKit V1.
+- Sensor ultrasónico HC-SR04.
+- Buzzer.
+- LED indicador.
+- Protoboard y cables de conexión.
+- Aplicación Android desarrollada con Kotlin.
+- Firebase Authentication y Realtime Database.
+
+### Funcionalidades implementadas
+
+- Inicio de sesión mediante Firebase Authentication.
+- Monitoreo de la distancia detectada por el sensor HC-SR04.
+- Activación automática de la alarma al detectar proximidad.
+- Activación y desactivación remota del sonido del buzzer.
+- Configuración del rango de detección desde Android.
+- Comunicación bidireccional entre ESP32 y Android mediante Firebase.
+- Registro automático de detecciones con fecha, hora y distancia.
+- Consulta del historial de alertas desde la aplicación.
+- Reconexión automática del ESP32 después de una interrupción de Wi-Fi.
+- Monitor serial para supervisar el funcionamiento del microcontrolador.
+
+### Funcionamiento del sistema
+
+1. El sensor HC-SR04 mide la distancia de los objetos cercanos.
+2. El ESP32 compara la distancia obtenida con el rango configurado.
+3. Si detecta un objeto dentro del rango, activa el LED y la alarma sonora, siempre que el buzzer no esté silenciado.
+4. El ESP32 envía la información a Firebase Realtime Database.
+5. HomeGuard muestra el estado actualizado del sistema.
+6. Cada nueva activación genera un registro en el historial.
+7. Desde Android se puede silenciar o habilitar el buzzer y modificar el rango de detección.
+
+### Pruebas realizadas
+
+El sistema fue probado utilizando un ESP32 físico conectado a un sensor HC-SR04, LED y buzzer.
+
+Se verificó:
+
+- Activación de la alarma con un objeto a 54 cm, utilizando un rango de 100 cm.
+- Desactivación de la alarma al alejar el objeto.
+- Silenciamiento y habilitación del buzzer desde Android.
+- Registro de las activaciones en Firebase.
+- Visualización del historial desde HomeGuard.
+- Recuperación automática de la comunicación Wi-Fi sin necesidad de presionar RESET.
+
+### Código del ESP32
+
+El archivo `Home_Guard_IoT.zip` contiene el proyecto incorporado para la integración del microcontrolador.
+
+### Tecnologías
+
+**Android:** Kotlin y Android Studio.
+
+**IoT:** ESP32, Arduino IDE y HC-SR04.
+
+**Servicios en la nube:** Firebase Authentication, Firebase Realtime Database y Firebase Cloud Messaging.
+
+### Estado del proyecto
+
+Prototipo funcional validado con hardware físico. Se encuentran pendientes las mejoras de gestión de roles, permisos diferenciados y notificaciones automáticas ante nuevas detecciones.
+
 ## 👨‍💻 Autor
 
 **Diego M.**
